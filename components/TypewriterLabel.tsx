@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const phrases = ["ENGINEERING LEAD", "PYTHON · AWS · CI/CD", "PRODUCT ENGINEERING"];
+const phrases = ["NEXT.JS DEVELOPER", "REACT DEVELOPER", "PYTHON · AWS · CI/CD", ""];
 
 export default function TypewriterLabel() {
   const [phraseIndex, setPhraseIndex] = useState(0);

@@ -81,3 +81,24 @@
 
 .brand,.nav nav,.nav-cta,.button,.eyebrow,.side-label,.text-link,.hero-note,.coord,.hero-foot,.job-index,.job-date,.company,.stats small,.statement .wrap>span,.card-top,.tags,.chips span,.portrait-badge span,.footer{font-size:14px!important}
 
+.project-card{padding:0!important;height:500px;min-height:500px;perspective:1200px;transform-style:preserve-3d;cursor:pointer}
+.project-card-inner{position:relative;flex:1;min-height:inherit;width:100%;transform-style:preserve-3d;transition:transform .72s cubic-bezier(.2,.72,.2,1);transition-duration:.72s!important}
+.project-card:hover .project-card-inner,.project-card:focus-within .project-card-inner{transform:rotateY(180deg)}
+.project-card-face{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;gap:16px;padding:clamp(22px,2vw,34px);border-radius:inherit;overflow:hidden;-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.project-card-front{transform:rotateY(0deg);justify-content:flex-start;gap:18px}
+.project-card-back{transform:rotateY(180deg);justify-content:flex-start;gap:8px}
+.project-card-face h3{margin:0;font-size:clamp(22px,2vw,28px)}
+.project-card-front p{margin:0;max-width:38ch;color:#b4bdc7;line-height:1.7}
+.project-card-details{display:grid;gap:8px}
+.project-card-details h4,.project-skills h4{margin:0 0 4px;color:var(--blue);font:600 14px var(--mono);text-transform:uppercase;letter-spacing:.08em}
+.project-card-details ul{margin:0;padding-left:18px;color:#b4bdc7;line-height:1.4}
+.project-card-details li+li{margin-top:2px}
+.project-skills{margin-top:auto}.project-skills h4{margin-bottom:8px}
+.project-skills>div{display:flex;flex-wrap:wrap;gap:6px}
+.project-skills span{border:1px solid #536273;border-radius:30px;padding:5px 9px;color:#d5dce3;font:14px var(--mono)}
+.project-card:hover .project-card-details ul,.project-card:hover .project-card-front p{color:#17344f}
+.project-card:hover .project-skills span{border-color:#183d61;color:#183d61}
+.project-card:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+@media(max-width:700px){.project-card{height:520px;min-height:520px}}
+@media(prefers-reduced-motion:reduce){.project-card-inner{transition-duration:.01ms!important}}
+.project-card-details strong{font-weight:700;color:inherit}
